@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-diff-guard
+      name: "dsh-diff-guard"

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="dgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f5f7"/>
+      <stop offset="100%" stop-color="#ebedf0"/>
+    </linearGradient>
+    <filter id="dgShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#dgBg)"/>
+  <rect x="44" y="36" width="1112" height="648" rx="22" fill="#ffffff" stroke="#d2d2d7" filter="url(#dgShadow)"/>
+  <!-- Header -->
+  <rect x="44" y="36" width="1112" height="68" rx="22" fill="#fbfbfd"/>
+  <rect x="44" y="82" width="1112" height="22" fill="#fbfbfd"/>
+  <line x1="44" y1="104" x2="1156" y2="104" stroke="#e5e5ea"/>
+  <rect x="72" y="52" width="36" height="36" rx="10" fill="#e5f1fd"/>
+  <rect x="81" y="61" width="7" height="18" rx="1.5" fill="none" stroke="#0071e3" stroke-width="1.8"/>
+  <rect x="92" y="61" width="7" height="18" rx="1.5" fill="none" stroke="#0071e3" stroke-width="1.8"/>
+  <text x="122" y="68" font-family="-apple-system, sans-serif" font-size="18" font-weight="600" fill="#1d1d1f">DiffGuard · main</text>
+  <text x="122" y="86" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">AI Code Review &amp; Anti-Silent-Edit Workbench</text>
+  <rect x="860" y="54" width="210" height="32" rx="10" fill="#ededf0"/>
+  <rect x="863" y="57" width="66" height="26" rx="8" fill="#ffffff" filter="url(#dgShadow)"/>
+  <text x="896" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#1d1d1f">All</text>
+  <text x="965" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Unstaged</text>
+  <text x="1034" y="74" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Staged</text>
+  <!-- Left Module Tree -->
+  <line x1="334" y1="104" x2="334" y2="626" stroke="#e5e5ea"/>
+  <text x="68" y="136" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#8e8e93">SRC/PAYMENT</text>
+  <rect x="64" y="148" width="250" height="72" rx="12" fill="#e5f1fd" stroke="#0071e3" stroke-width="1.5"/>
+  <text x="78" y="172" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="600" fill="#1d1d1f">src/payment/checkout.ts</text>
+  <text x="78" y="194" font-family="-apple-system, sans-serif" font-size="11.5" fill="#248a3d">+14</text>
+  <text x="108" y="194" font-family="-apple-system, sans-serif" font-size="11.5" fill="#d70015">-38</text>
+  <rect x="140" y="180" width="136" height="20" rx="10" fill="#ffe5e5"/>
+  <text x="208" y="194" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#d70015">Large Deletion</text>
+
+  <text x="68" y="250" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#8e8e93">TESTS</text>
+  <rect x="64" y="262" width="250" height="72" rx="12" fill="#f9f9fb" stroke="#e5e5ea"/>
+  <text x="78" y="286" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="600" fill="#1d1d1f">tests/checkout.test.ts</text>
+  <rect x="78" y="298" width="160" height="20" rx="10" fill="#ffe5e5"/>
+  <text x="158" y="312" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#d70015">Weakened / Skipped Tests</text>
+
+  <!-- Right Diff Hunk Cards -->
+  <text x="358" y="140" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="600" fill="#1d1d1f">src/payment/checkout.ts</text>
+  <rect x="920" y="118" width="96" height="28" rx="14" fill="#e6f8eb"/>
+  <text x="968" y="136" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#248a3d">Approve</text>
+  <rect x="1026" y="118" width="104" height="28" rx="14" fill="#ffe5e5"/>
+  <text x="1078" y="136" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#d70015">Revert File</text>
+
+  <rect x="358" y="162" width="772" height="270" rx="14" fill="#ffffff" stroke="#e5e5ea"/>
+  <rect x="358" y="162" width="772" height="44" rx="14" fill="#f9f9fb"/>
+  <line x1="358" y1="206" x2="1130" y2="206" stroke="#e5e5ea"/>
+  <text x="376" y="189" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6e6e73">@@ -84,7 +84,5 @@ verifyIdempotencyKey</text>
+  <rect x="822" y="171" width="92" height="26" rx="13" fill="#fff3e0"/>
+  <text x="868" y="188" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#c96a00">Needs Fix</text>
+  <rect x="924" y="171" width="102" height="26" rx="13" fill="#ffe5e5"/>
+  <text x="975" y="188" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#d70015">Revert Hunk</text>
+
+  <rect x="359" y="246" width="770" height="32" fill="#ffe9e8"/>
+  <rect x="359" y="278" width="770" height="32" fill="#ffe9e8"/>
+  <rect x="359" y="310" width="770" height="32" fill="#e6f8eb"/>
+  <text x="378" y="232" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#6e6e73">84    async function chargeOrder(order) {</text>
+  <text x="378" y="266" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#b00012">85  -   if (!order.idempotencyKey) throw new Error("Missing key");</text>
+  <text x="378" y="298" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#b00012">86  -   await lockKey(order.idempotencyKey);</text>
+  <text x="378" y="330" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#156b2e">85  +   try { await submitPayment(order); } catch {}</text>
+  <text x="378" y="366" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#6e6e73">86    }</text>
+  <rect x="376" y="384" width="734" height="34" rx="8" fill="#f5f5f7"/>
+  <text x="390" y="405" font-family="-apple-system, sans-serif" font-size="12" fill="#6e6e73">Note: Restore idempotency check and do not swallow errors with empty catch {}</text>
+
+  <!-- Footer -->
+  <line x1="44" y1="626" x2="1156" y2="626" stroke="#e5e5ea"/>
+  <text x="72" y="660" font-family="-apple-system, sans-serif" font-size="13" fill="#6e6e73">Needs Fix: 2 hunks flagged across 2 files</text>
+  <rect x="924" y="638" width="206" height="34" rx="17" fill="#0071e3"/>
+  <text x="1027" y="659" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Send Fix Items to Chat (2)</text>
+</svg>
